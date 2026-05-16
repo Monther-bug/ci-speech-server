@@ -1,0 +1,15 @@
+{
+    "id2label": {
+        "0": "incorrect",
+        "1": "correct"
+    },
+    "label2id": {
+        "incorrect": 0,
+        "correct": 1
+    },
+    "sample_rate": 16000,
+    "max_length": 32000,
+    "model_name": "facebook/wav2vec2-xls-r-300m",
+    "input_name": "input_values",
+    "output_name": "logits"
+}

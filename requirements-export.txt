@@ -1,0 +1,5 @@
+# Extra deps needed only to export & quantize the model to ONNX.
+# Install on top of requirements.txt:  pip install -r requirements-export.txt
+optimum[onnxruntime]==1.23.1
+onnx==1.16.2
+onnxruntime==1.19.2

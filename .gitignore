@@ -1,0 +1,24 @@
+# Model weights — never committed (file is ~1.2 GB)
+model/
+*.safetensors
+*.onnx
+*.bin
+!training_args.bin
+
+# ONNX export outputs
+onnx_out/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+.env
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
